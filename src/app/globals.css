@@ -1,0 +1,18 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-background: #FAFAFA;
+  --color-foreground: #141414;
+  --font-sans: var(--font-inter), sans-serif;
+  --font-serif: var(--font-display), serif;
+  --font-display: var(--font-display), serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #FAFAFA;
+  color: #141414;
+}
